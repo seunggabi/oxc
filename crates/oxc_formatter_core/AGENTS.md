@@ -217,6 +217,6 @@ The printer's fast paths for a group with a flat summary (`format_element/flat.r
 
 - Every printer test prints its document with the summaries, then again without them, and requires the same output
 - A summary is only sound if printing the group flat leaves the printer as the normal path does:
-  a tag whose effect outlives the group (a level `dedent`, an indent left on the stack) gives no summary
+  a tag whose effect outlives the group (a level `dedent`) gives no summary
 - A change to what gives a summary, or to how the normal path prints flat, comes with a printer test of the IR shape it concerns,
   written by hand when the builders cannot write it (content that crosses an `Interned`)
